@@ -27,10 +27,30 @@
 # Functions
 
 ## initApp()
+    Kalder buildLoadingScreen(), opdaterer myApp med dom elementet med id "myApp" og kalder fetchData().
+
 ## fetchData()
-## dataConversion()
+    Henter data fra open-meto API. [**HER**](https://open-meteo.com/en/docs).
+
+## dataConversion(rawData)
+    Modtager rawData.
+    Sender rawData til makeWeekData() og opdaterer weekData med resultatet.
+    Sender rawData til makeDaydata() og opdaterer dayData med resultatet.
+    Opdaterer currentViewTime til 0.
+    Kalder buildDayView()
+
 ## makeWeekData()
+    Kræver modtaget data.
+    Omsætter modtaget data til formatet beskrevet i weekData her over.
+    Returnerer formateret data.
+
 ## makeDayData()
+    Kræver modtaget data.
+    Omsætter modtaget data til formatet beskrevet i weekData her over.
+    Returnerer formateret data.
+
 ## buildDayView()
+
 ## buildWeekView()
+
 ## swipeDetection()
