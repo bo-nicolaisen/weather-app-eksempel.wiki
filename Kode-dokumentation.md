@@ -31,6 +31,7 @@
 
 ## fetchData()
     Henter data fra open-meto API. [**HER**](https://open-meteo.com/en/docs).
+kalder dataConversion med rå data
 
 ## dataConversion(rawData)
     Modtager rawData.
