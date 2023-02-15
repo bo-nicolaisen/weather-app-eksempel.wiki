@@ -13,6 +13,7 @@
 ## weekData
     Array med data objekter for hver dag.
     Properties:
+    day: date
     temperature: number. fra data.
     feelsLike: number, feels like temp fra data.
     windSpeed: number, vind hastighed fra data.
