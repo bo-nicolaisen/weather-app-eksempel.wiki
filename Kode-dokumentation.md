@@ -1,6 +1,6 @@
 # Global variables
 ##  dayData
-    array med data for hver time.
+    Array med data for hver time.
     Properties:
     hour: number, time tal for data.
     temperature: number. fra data.
@@ -10,19 +10,19 @@
     windDirection: nunmer, vind retning i grader. 
     weatherCode: number, fra data baseret på int. weather codes.
 
-## weekdata
-   Array med data objekter for hver dag.
-   Properties:
-   temperature: number. fra data.
-   feelsLike: number, feels like temp fra data.
-   windSpeed: number, vind hastighed fra data.
-   windDirection: nunmer, vind retning i grader. 
-   weatherCode: number, fra data baseret på int. weather codes.
-   
+## weekData
+    Array med data objekter for hver dag.
+    Properties:
+    temperature: number. fra data.
+    feelsLike: number, feels like temp fra data.
+    windSpeed: number, vind hastighed fra data.
+    windDirection: nunmer, vind retning i grader. 
+    weatherCode: number, fra data baseret på int. weather codes.
+
 ## myApp
-   DOM tag til app view. HTML element
+    DOM tag til app view. HTML element
 ## currentViewTime
-   bruges af dayview for at genere time view, modififeres af swipe funktionen. number mellem 0 og 23.
+    bruges af dayview for at genere time view, modififeres af swipe funktionen. number mellem 0 og 23.
 
 # Functions
 
