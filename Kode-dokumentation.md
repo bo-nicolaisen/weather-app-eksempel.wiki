@@ -1,4 +1,8 @@
-# Global variabled
+# Global variables
+##  dayData
+## weekdata
+## myApp
+## currentViewTime
 # Functions
 
 ## initApp()
