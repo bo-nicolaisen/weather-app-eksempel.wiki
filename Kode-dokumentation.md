@@ -46,11 +46,18 @@
 
 ## makeDayData()
     Kræver modtaget data.
-    Omsætter modtaget data til formatet beskrevet i weekData her over.
+    Omsætter modtaget data til formatet beskrevet i dayData her over.
     Returnerer formateret data.
 
 ## buildDayView()
+    Bygger day view udfra currentViewTime, dayData og design oplæg fra XD handoff.
+    Skal bruge understøttende CSS classes.
 
 ## buildWeekView()
+    Bygger day view udfra weekData og design oplæg fra XD handoff.
+    Skal bruge understøttende CSS classes.
+
 
 ## swipeDetection()
+    Et system af event handlers der kan detektere swipe og retning. 
+    Skal undersøges hvordan man gør.
