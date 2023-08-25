@@ -31,6 +31,9 @@
 ## initApp()
     Kalder buildLoadingScreen(), opdaterer myApp med dom elementet med id "myApp" og kalder fetchData().
 
+## BuildLoadingScreen()
+    byg et view der fortæller brugeren at vi loader data
+
 ## fetchData()
     Henter data fra open-meto API. [**HER**](https://open-meteo.com/en/docs).
 kalder dataConversion med rå data
