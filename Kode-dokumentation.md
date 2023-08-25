@@ -1,5 +1,6 @@
 # Global variables
 ##  dayData
+    Skriv hvad der ønskes gemt i variablen eks. data fra api... format kommer senere
     Array med data for hver time.
     Properties:
     hour: number, time tal for data.
